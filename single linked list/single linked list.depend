@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1728546565 source:d:\dsa lab\single linked list\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

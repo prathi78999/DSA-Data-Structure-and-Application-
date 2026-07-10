@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1729049825 source:d:\dsa lab\doubly linked list\doubly\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
